@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+numpy
+pandas
+scikit-learn
+xgboost
+imbalanced-learn
+pydantic
+PyJWT
+passlib[bcrypt]
+streamlit
+plotly
